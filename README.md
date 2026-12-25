@@ -6,6 +6,12 @@ Assign your four Fire TV remote app buttons to the apps you use. Each Fire TV ke
 
 **[Download the Android APK](https://raw.githubusercontent.com/pfigueira-csm/FireTV/main/TV.apk)** · Version 3.0 · English · [SHA-256](SHA256SUMS.txt)
 
+<p align="center">
+  <a href="screenshots/remote-shortcuts.png">
+    <img src="screenshots/remote-shortcuts.png" width="800" alt="Remote Shortcuts on Fire TV, showing the four remote buttons assigned to Stremio, SmartTube Beta, App Library and Kodi">
+  </a>
+</p>
+
 ## Install with Downloader
 
 1. Open **Downloader** on your Android-based Fire TV. Enter **`7340005`** in the URL field and choose **Go**.
