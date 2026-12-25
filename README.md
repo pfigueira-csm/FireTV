@@ -1,14 +1,18 @@
 # Remote Shortcuts
 
+**Downloader code `7340005`** · [aftv.news/7340005](https://aftv.news/7340005) · [Verify the destination](https://aftv.news/7340005+)
+
 Assign your four Fire TV remote app buttons to the apps you use. Each Fire TV keeps its own choices, including the physical button order, across restarts.
 
 **[Download the Android APK](https://raw.githubusercontent.com/pfigueira-csm/FireTV/main/TV.apk)** · Version 3.0 · English · [SHA-256](SHA256SUMS.txt)
 
 ## Install with Downloader
 
-1. Open **Downloader** on your Android-based Fire TV. Enter the direct link below and choose **Go**.
+1. Open **Downloader** on your Android-based Fire TV. Enter **`7340005`** in the URL field and choose **Go**.
 2. Select **Install** and then **Open**. If prompted, allow installs from Downloader for this installation.
-3. If this Fire TV already has active Remote Shortcuts profiles, your choices carry over. For a first installation, complete button activation with an Android phone using the steps below.
+3. If this Fire TV already has active Remote Shortcuts profiles, your choices carry over. For a first installation, [activate the buttons from an Android phone](#install-and-activate-from-an-android-phone).
+
+If the code does not work, enter this direct APK link in Downloader.
 
 ```text
 https://github.com/pfigueira-csm/FireTV/raw/main/TV.apk
